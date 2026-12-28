@@ -11,7 +11,7 @@
 <p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
-  <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cc/download_facefusion-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 FaceFusion is an open-source face manipulation platform maintained by Henry Ruhs at github.com/facefusion/facefusion. On 28 December 2026 the repository showed 31,336 stars, 5,143 forks and no open issues, with the last push on 27 December 2026. The current release is 3.10.1, published on 19 December 2026. The project is distributed under the OpenRAIL-AS license, and the individual models carry their own licenses, listed on the documentation site docs.facefusion.io.
@@ -31,7 +31,7 @@ This page covers the Windows install path: requirements, the steps from conda to
 ![FaceFusion benchmark layout listing test videos from 240p to 2160p with cycle count, average run time, fastest and slowest runs and relative FPS](screenshots/facefusion-2026-1.jpg)
 
 <p align="center">
-  <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cc/download_facefusion-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ## Features
@@ -147,7 +147,7 @@ Use the download button on this page — it opens the FaceFusion 2026 3.10.1 off
 Independent build. This Windows package was assembled by independent maintainers and is not an official release from the vendor named above. Product names and logos belong to their owners, and nothing here implies endorsement. The build is provided as is, without warranty of any kind.
 
 <p align="center">
-  <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cc/download_facefusion-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 
