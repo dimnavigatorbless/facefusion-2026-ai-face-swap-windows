@@ -1,11 +1,14 @@
 <p align="center"><img src="screenshots/logo.png" alt="FaceFusion 2026 logo" width="96"></p>
 <h1 align="center">FaceFusion 2026</h1>
 <p align="center">Open-source face manipulation platform for Windows, with face swap, lip sync, face enhancer and background remover running locally through ONNX Runtime</p>
+<p align="center"><b>FaceFusion 2026 3.10.1 — free download for Windows 10/11 (full version, offline installer, x64) · Updated December 2026</b></p>
 <p align="center">
   <img alt="License" src="https://img.shields.io/badge/license-MIT-blue">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6">
   <img alt="Version" src="https://img.shields.io/badge/version-3.10.1-informational">
 </p>
+
+<p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
   <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
@@ -23,33 +26,34 @@ This page covers the Windows install path: requirements, the steps from conda to
 
 ## Screenshots
 
-![FaceFusion 3.10 main window with the processors panel, source and target file previews, frame preview and face swapper, face enhancer, face selector and face masker settings](screenshots/facefusion_2026_ui.jpg)
+![FaceFusion 3.10 main window with the processors panel, source and target file previews, frame preview and face swapper, face enhancer, face selector and face masker settings](screenshots/facefusion-2026-2.jpg)
 
-![FaceFusion benchmark layout listing test videos from 240p to 2160p with cycle count, average run time, fastest and slowest runs and relative FPS](screenshots/facefusion_2026_benchmark.jpg)
+![FaceFusion benchmark layout listing test videos from 240p to 2160p with cycle count, average run time, fastest and slowest runs and relative FPS](screenshots/facefusion-2026-1.jpg)
 
 <p align="center">
   <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
-## What's inside
+## Features
+
 
 - **Face swapper with fourteen models:** Swap one face or every face in an image or video. Models include inswapper_128 and its fp16 variant, simswap_256, simswap_unofficial_512, ghost_1/2/3_256, hififace_unofficial_256, hyperswap_1a/1b/1c_256, uniface_256, blendswap_256 and alphaface_256, with a pixel boost from 128x128 to 1024x1024 for sharper results on large faces.
-
 - **Face enhancer, editor and restorer:** The enhancer rebuilds facial detail with CodeFormer, GFPGAN 1.2 to 1.4, GPEN BFR at 256 to 2048, or RestoreFormer++. Face editor changes expression, pose and region attributes, expression restorer repairs motion blur, and the age modifier shifts apparent age with the fran model.
-
 - **Lip sync and voice extraction:** Drive a talking head from an audio file or video: lip_syncer aligns mouth movements to speech while the voice extractor pulls the vocal track first. Useful for dubbing, localization and avatar clips.
-
 - **Background remover and frame upscaling:** Strip the background or fill it with a solid color using BiSeNet or the corridor_key and ben_3 models, with a despill color to clean edges. Frame enhancer and frame colorizer upscale or colorize whole frames, not just the face.
-
 - **Gradio UI with four layouts:** The default layout shows source and target previews, processor toggles and model pickers side by side. Extra layouts add a saved job queue, a benchmark table and a live webcam mode, selectable with --ui-layouts.
-
 - **CLI, batch and headless runs:** Every UI option has a command line equivalent. Commands include run, headless-run, batch-run, benchmark, and job-create, job-submit, job-run and job-retry for queued work, so long jobs run without a browser.
-
 - **Hardware acceleration:** Execution providers cover CPU, CUDA, TensorRT, DirectML, ROCm, MIGraphX, OpenVINO and CoreML. The installer takes the target as a positional argument, for example python install.py cuda@12 or directml, and picks matching ONNX Runtime builds.
-
 - **One configuration file:** facefusion.ini stores defaults for paths, processors, execution threads, output quality and UI choices, so a working setup carries over between runs. Command line flags override it when needed.
 
-## How it works
+## What's new in 3.10.1
+
+- **Face swapper with fourteen models**
+- **Face enhancer, editor and restorer**
+- **Lip sync and voice extraction**
+- **Background remover and frame upscaling**
+
+## How to install
 
 1. Install the prerequisites from an elevated terminal on Windows: winget install -e --id Git.Git, then Miniconda3 at version py312, then Gyan.FFmpeg 7.0.2. Close and reopen the terminal so PATH picks them up.
 2. Create the environment: conda init --all, then conda create --name facefusion python=3.12 pip=25.0 and conda activate facefusion. Clone the repository with git clone https://github.com/facefusion/facefusion and enter the folder.
@@ -130,6 +134,14 @@ Yes. The project links a Windows installer and a macOS installer from the README
 
 </details>
 
+<details>
+<summary>Where can I download FaceFusion 2026 for Windows 11/10?</summary>
+
+Use the download button on this page — it opens the FaceFusion 2026 3.10.1 offline installer guide for Windows 10/11 (x64) with system requirements, screenshots and FAQ. Keywords: facefusion 2026 free download, facefusion 2026 download for Windows.
+
+</details>
+
+
 ## Notes
 
 Independent build. This Windows package was assembled by independent maintainers and is not an official release from the vendor named above. Product names and logos belong to their owners, and nothing here implies endorsement. The build is provided as is, without warranty of any kind.
@@ -137,6 +149,13 @@ Independent build. This Windows package was assembled by independent maintainers
 <p align="center">
   <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
+
+
+*Search tags: facefusion 2026 · facefusion 2026 free download · facefusion 2026 full version · facefusion 2026 offline installer · facefusion 2026 windows 11 · facefusion 2026 windows 10 · facefusion 2026 setup · facefusion 2026 x64*
+
+## Credits
+
+This guide and its screenshots were prepared by independent maintainers. Windows is a trademark of Microsoft Corporation. All product names, logos, and brands are property of their respective owners.
 
 ## License
 
