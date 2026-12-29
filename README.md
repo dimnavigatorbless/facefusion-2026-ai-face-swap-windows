@@ -36,7 +36,6 @@ This page covers the Windows install path: requirements, the steps from conda to
 
 ## Features
 
-
 - **Face swapper with fourteen models:** Swap one face or every face in an image or video. Models include inswapper_128 and its fp16 variant, simswap_256, simswap_unofficial_512, ghost_1/2/3_256, hififace_unofficial_256, hyperswap_1a/1b/1c_256, uniface_256, blendswap_256 and alphaface_256, with a pixel boost from 128x128 to 1024x1024 for sharper results on large faces.
 - **Face enhancer, editor and restorer:** The enhancer rebuilds facial detail with CodeFormer, GFPGAN 1.2 to 1.4, GPEN BFR at 256 to 2048, or RestoreFormer++. Face editor changes expression, pose and region attributes, expression restorer repairs motion blur, and the age modifier shifts apparent age with the fran model.
 - **Lip sync and voice extraction:** Drive a talking head from an audio file or video: lip_syncer aligns mouth movements to speech while the voice extractor pulls the vocal track first. Useful for dubbing, localization and avatar clips.
@@ -141,7 +140,6 @@ Use the download button on this page — it opens the FaceFusion 2026 3.10.1 off
 
 </details>
 
-
 ## Notes
 
 Independent build. This Windows package was assembled by independent maintainers and is not an official release from the vendor named above. Product names and logos belong to their owners, and nothing here implies endorsement. The build is provided as is, without warranty of any kind.
@@ -149,9 +147,6 @@ Independent build. This Windows package was assembled by independent maintainers
 <p align="center">
   <a href="https://software-expert.cc/download_facefusion-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
-
-
-*Search tags: facefusion 2026 · facefusion 2026 free download · facefusion 2026 full version · facefusion 2026 offline installer · facefusion 2026 windows 11 · facefusion 2026 windows 10 · facefusion 2026 setup · facefusion 2026 x64*
 
 ## Credits
 
